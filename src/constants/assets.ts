@@ -19,10 +19,18 @@ export const ASSET_DAI: IAsset = {
     decimals: 6,
 };
 
+
+export const ASSET_USDC: IAsset = {
+    //is it right? USDC is not tether
+    name: 'Tether USDC',
+    symbol: 'USDC',
+    decimals: 6,
+};
+
 export const ASSET_WETH: IAsset = {
     name: 'Wrapped Ether',
     symbol: 'WETH',
     decimals: 18,
 };
 
-export const ASSETS: IAsset[] = [ASSET_LAKE, ASSET_ETH, ASSET_USDT, ASSET_WETH];
+export const ASSETS: IAsset[] = [ASSET_LAKE, ASSET_ETH, ASSET_USDC, ASSET_DAI, ASSET_WETH];
