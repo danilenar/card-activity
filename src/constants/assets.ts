@@ -13,9 +13,10 @@ export const ASSET_ETH: IAsset = {
     decimals: 18,
 };
 
-export const ASSET_USDC: IAsset = {
+export const ASSET_USDT: IAsset = {
     name: 'Tether USDC',
     symbol: 'USDC',
+    decimals: 6,
 };
     
 export const ASSET_DAI: IAsset = {
